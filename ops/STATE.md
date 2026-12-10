@@ -29,3 +29,12 @@ Week 0: validate and warm up. Week 0 starts Monday 2026-12-14 (assumed; change i
 ## Gate progress
 - Waitlist signups: 0 / 200
 - Splitwise limits confirmed: no
+
+## Supabase (updated 2026-12-10)
+- Project `splitfree`, ref `gsnuktpgfzeslewnxngo`, us-east-1, Postgres 17.
+- Applied: `0001_init` (6 tables, RLS on all, helper functions).
+- Pending: `0002_private_helpers` moves the RLS helpers out of the public API
+  (fixes Supabase security lint 0029). It drops two functions and recreates
+  six policies, so Supabase asks for confirmation before it runs.
+- Use the publishable key (`sb_publishable_...`) in the app, not the legacy anon JWT.
+- No profile row is created on sign-up yet; the app or a trigger must create it.
