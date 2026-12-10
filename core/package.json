@@ -1,0 +1,13 @@
+{
+  "name": "@splitfree/core",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Pure split, balance and debt-simplification logic for SplitFree.",
+  "license": "MIT",
+  "type": "module",
+  "main": "src/index.ts",
+  "scripts": {
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  }
+}

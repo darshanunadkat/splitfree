@@ -1,0 +1,1 @@
+Implement GitHub issue #N in <you>/splitfree on branch issue-N. Read ops/PLAN.md hard rules first. Write or update tests first (core/ with Vitest, app flows with Maestro), then the code. Run lint, typecheck and tests until green. Open a PR that links the issue and explains the change in 3 lines. Do not merge.
