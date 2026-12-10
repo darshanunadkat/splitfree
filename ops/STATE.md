@@ -29,3 +29,21 @@ Week 0: validate and warm up. Week 0 starts Monday 2026-12-14 (assumed; change i
 ## Gate progress
 - Waitlist signups: 0 / 200
 - Splitwise limits confirmed: no
+
+## Supabase (updated 2026-12-10)
+- Project `splitfree`, ref `gsnuktpgfzeslewnxngo`, us-east-1, Postgres 17.
+- Applied migrations: `0001_init`, `0002_private_helpers`, `0003_grants_and_profiles`.
+  Repo files in `supabase/migrations/` match the live database.
+- RLS smoke test (`supabase/tests/rls_smoke.sql`) passed 17/17 checks; Supabase
+  security advisor reports no issues.
+- A profile row is created automatically on sign-up (trigger on auth.users).
+- Use the publishable key (`sb_publishable_...`) in the app, not the legacy anon JWT.
+- Not built yet: joining a group by invite link (#7). Plan: Supabase anonymous
+  sign-in for guests + a `join_group(token, name)` function.
+- Generate DB types for the app with the Supabase connector or CLI when #1 starts.
+
+## Research
+- Issue #3 done: see `ops/research/splitwise-limits.md`. The daily cap is real but the
+  exact number (3 or 4) is unconfirmed; check in the app before quoting it. Many small
+  competitors already target "Splitwise alternative", so lead with open source,
+  self-hosting, no account for friends, and no ads.
